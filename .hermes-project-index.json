@@ -1,0 +1,17 @@
+{
+  "project_name": "prueba_proyecto_hermes",
+  "project_root": "/data/data/com.termux/files/home/proyectos/prueba_proyecto_hermes",
+  "frameworks": [],
+  "entry_points": [],
+  "summary": {
+    "source_files": 0,
+    "total_lines": 0,
+    "dirs_scanned": 34
+  },
+  "key_files": [],
+  "_meta": {
+    "indexed_at": 1779566743,
+    "file_count": 0,
+    "file_hashes": {}
+  }
+}
